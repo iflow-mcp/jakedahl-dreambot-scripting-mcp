@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: iflow-mcp_jakedahl-dreambot-scripting-mcp
+Version: 0.1.0
+Summary: An MCP for DreamBot scripting documentation
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: mcp>=1.0.0
+Requires-Dist: requests>=2.25.0
+Requires-Dist: beautifulsoup4
+
+A mcp for dreambot scripting.

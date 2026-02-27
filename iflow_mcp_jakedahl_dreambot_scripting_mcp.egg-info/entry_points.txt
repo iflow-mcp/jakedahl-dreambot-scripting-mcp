@@ -1,0 +1,2 @@
+[console_scripts]
+dreambot-dev-server = server:main

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_jakedahl-dreambot-scripting-mcp"
+version = "0.1.0"
+description = "An MCP for DreamBot scripting documentation"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "mcp>=1.0.0",
+    "requests>=2.25.0",
+    "beautifulsoup4",
+]
+
+[project.scripts]
+dreambot-dev-server = "server:main"
